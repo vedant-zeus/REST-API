@@ -1,6 +1,9 @@
 const express = require("express");
+const cors = require("cors"); 
 const app = express();
+
 app.use(express.json());
+app.use(cors()); 
 
 const USER_ID = "va5726";
 const EMAIL_ID = "va5726@srmist.edu.in";
